@@ -51,7 +51,6 @@ Thanks to the enthusiastic friends, their video introductions are more lively an
 
 
 
-
 - [12/19/2023] 🔥 We released **WizardMath-7B-V1.1** trained from Mistral-7B, the **SOTA 7B math LLM**, achieves **83.2 pass@1** on GSM8k, and **33.0 pass@1** on MATH.
 
 - [12/19/2023] 🔥 **WizardMath-7B-V1.1** outperforms **ChatGPT 3.5**, **Gemini Pro**, **Mixtral MOE**, and **Claude Instant** on GSM8K pass@1.
@@ -134,7 +133,7 @@ Thank you for your understanding.
 
 ## Hiring
 
-- &#x1F4E3; We are looking for highly motivated students to join us as interns to create more intelligent AI together. Please contact caxu@microsoft.com
+- 📣 We are looking for highly motivated students to join us as interns to create more intelligent AI together. Please contact caxu@microsoft.com
 
 <!-- Although on our **complexity-balanced test set**, **WizardLM-7B has more cases that are preferred by human labelers than ChatGPT** in the high-complexity instructions (difficulty level >= 8), it still lags behind ChatGPT on the entire test set, and we also consider WizardLM to still be in a **baby state**. This repository will **continue to improve WizardLM**, train on larger scales, add more training data, and innovate more advanced large-model training methods. -->
 
@@ -180,7 +179,7 @@ We adopt the automatic evaluation framework based on GPT-4 proposed by FastChat 
 
 ### WizardLM-30B performance on different skills.
 
-The following figure compares WizardLM-30B and ChatGPT’s skill on Evol-Instruct testset. The result indicates that WizardLM-30B achieves 97.8% of ChatGPT’s performance on average, with almost 100% (or more than) capacity on 18 skills, and more than 90% capacity on 24 skills.
+The following figure compares WizardLM-30B and ChatGPT's skill on Evol-Instruct testset. The result indicates that WizardLM-30B achieves 97.8% of ChatGPT's performance on average, with almost 100% (or more than) capacity on 18 skills, and more than 90% capacity on 24 skills.
 
 <p align="center" width="100%">
 <a ><img src="imgs/evol-testset_skills-30b.png" alt="WizardLM" style="width: 100%; min-width: 300px; display: block; margin: auto;"></a>
@@ -246,3 +245,4 @@ The resources, including code, data, and model weights, associated with this pro
 
 [![Star History Chart](https://api.star-history.com/svg?repos=nlpxucan/WizardLM&type=Timeline)](https://star-history.com/#nlpxucan/WizardLM&Timeline)
 
+Related project: [stanford_alpaca](https://github.com/tatsu-lab/stanford_alpaca)
